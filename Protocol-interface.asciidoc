@@ -17,7 +17,7 @@ _Version_ : 0.1.0
 
 === URI scheme
 [%hardbreaks]
-_Host_ : paychan.runeks.me (server running on Bitcoin testnet)
+_Host_ : paychan.runeks.me (test server running on Bitcoin testnet3)
 _Schemes_ : HTTPS
 
 

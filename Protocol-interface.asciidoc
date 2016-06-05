@@ -17,8 +17,8 @@ _Version_ : 0.1.0
 
 === URI scheme
 [%hardbreaks]
-_Host_ : localhost:8000
-_Schemes_ : HTTP
+_Host_ : paychan.runeks.me (server running on Bitcoin testnet)
+_Schemes_ : HTTPS
 
 
 

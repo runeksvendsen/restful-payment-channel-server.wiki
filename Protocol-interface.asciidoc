@@ -27,7 +27,7 @@ _Schemes_ : HTTP
 == Paths
 
 [[_getfundinginfo]]
-=== Retrieve information about how to fund a new payment channel.
+=== 1. Retrieve information about how to fund a new payment channel.
 ....
 GET /fundingInfo
 ....
@@ -63,7 +63,7 @@ _required_|The expiration date/time for the channel (Unix timestamp). After this
 |===
 
 [[_createpaymentchannel]]
-=== Create a new payment channel
+=== 2. Create a new payment channel
 ....
 POST /channels/new
 ....
@@ -110,7 +110,7 @@ _required_|Channel payment. New channel payment transferring additional value to
 
 
 [[_paypaymentchannel]]
-=== Make payment over an existing payment channel
+=== 3. Make payment over an existing payment channel
 ....
 PUT /channels/{funding_txid}/{funding_vout}
 ....
@@ -158,7 +158,7 @@ _required_|Channel payment. New channel payment transferring additional value to
 
 
 [[_deletepaymentchannel]]
-=== Delete an existing payment channel
+=== 4. Delete an existing payment channel
 ....
 DELETE /channels/{funding_txid}/{funding_vout}
 ....

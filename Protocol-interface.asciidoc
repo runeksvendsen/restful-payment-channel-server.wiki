@@ -62,6 +62,7 @@ _required_|The expiration date/time for the channel (Unix timestamp). After this
 |*400*|Invalid input (see header for error description)|No Content
 |===
 
+
 [[_createpaymentchannel]]
 === 2. Create a new payment channel
 ....
